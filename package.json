@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "bullmq": "6.5.1",
-    "fastify": "^5.12.5",
+    "fastify": "^5.12.8",
     "iconv-lite": "^0.7.3",
     "ioredis": "5.11.1",
     "otplib": "^13.5.0",
